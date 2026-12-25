@@ -1,0 +1,249 @@
+{
+  "id": "org.nexotaco.media",
+  "version": "1.0.0",
+  "name": "NEXOTACO",
+  "description": "NEXOTACO · Catálogo de películas y series. Manifiesto de compatibilidad Stremio. Requiere un backend compatible.",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream",
+    "subtitles"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "nexora_",
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "nexora_featured_movies",
+      "name": "NEXOTACO · Destacados (películas)",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "nexora_movies",
+      "name": "NEXOTACO · Películas",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "nexora_kids_movies",
+      "name": "NEXOTACO · Kids (películas)",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "nexora_anime_movies",
+      "name": "NEXOTACO · Anime (películas)",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "nexora_explorar_movies",
+      "name": "NEXOTACO · Explorar (películas)",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "nexora_free_movies",
+      "name": "NEXOTACO · Gratis (películas)",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "nexora_latest_movies",
+      "name": "NEXOTACO · Recientes (películas)",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "nexora_search_movies",
+      "name": "NEXOTACO · Buscar películas",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": true
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "nexora_featured_series",
+      "name": "NEXOTACO · Destacados (series)",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "nexora_series",
+      "name": "NEXOTACO · Series",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "nexora_kids_series",
+      "name": "NEXOTACO · Kids (series)",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "nexora_anime_series",
+      "name": "NEXOTACO · Anime (series)",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "nexora_explorar_series",
+      "name": "NEXOTACO · Explorar (series)",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "nexora_free_series",
+      "name": "NEXOTACO · Gratis (series)",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "nexora_latest_series",
+      "name": "NEXOTACO · Recientes (series)",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "nexora_search_series",
+      "name": "NEXOTACO · Buscar series",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": true
+        },
+        {
+          "name": "skip"
+        }
+      ]
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}
